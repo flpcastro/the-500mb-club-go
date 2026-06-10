@@ -1,0 +1,9 @@
+{
+  "collaborators": [
+    {
+      "name": "Felipe de Castro Curto",
+      "social_links": ["https://github.com/flpcastro", "https://linkedin.com/in/felipe-de-castro-curto"]
+    }
+  ],
+  "stack": ["go", "redis", "nginx"]
+}
